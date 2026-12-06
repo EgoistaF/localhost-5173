@@ -1,0 +1,10 @@
+# В репозитории всё текстовое хранится с переводами строк LF,
+# чтобы сборка на Linux-раннере GitHub Actions и работа на Windows не расходились.
+* text=auto eol=lf
+
+# Бинарные файлы не трогать
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
